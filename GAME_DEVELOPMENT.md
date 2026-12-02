@@ -1,6 +1,6 @@
 # 游戏制作与发行规范
 
-规范版本：2026-11-24.3。适用于 zhao1234pan 的 DEMO001～DEMO007。Git 执行范围见 [GIT_WORKFLOW.md](GIT_WORKFLOW.md)。
+规范版本：2026-12-02.1。适用于 zhao1234pan 的 DEMO001～DEMO007。Git 执行范围见 [GIT_WORKFLOW.md](GIT_WORKFLOW.md)。
 
 ## 按任务读取
 
@@ -17,6 +17,8 @@
 | 换电脑、换分支、接续未完成工作 | [双机协作](docs/team/TWO_COMPUTER_WORKFLOW.md) |
 
 ## 每次工作都适用的要求
+
+每次开发按[模块选型](docs/team/handbook/ENGINE_AND_ASSETS.md#优先复用-github-模块)优先复用成熟且适配的 GitHub 模块，核对收藏、维护和目标端证据。
 
 1. 核对实际仓库、目标游戏、分支、工作区与已确认范围。阅读该游戏的当前约定，不能因引用通用经验而缩减用户已授权的完整范围。
 2. 先说明玩家反复做的决定、代价和结果，完成真实可玩流程，再扩内容。选择要有后果，反馈要能让玩家理解自己的影响。
